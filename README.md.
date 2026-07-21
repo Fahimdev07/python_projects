@@ -1,0 +1,80 @@
+# 🎮 Rock Paper Scissors
+
+This is one of the first Python projects I built while learning programming. It's a simple command-line game where you play **Rock, Paper, Scissors** against the computer. The computer randomly chooses its move, and the game tells you whether you won, lost, or drew.
+
+## 🚀 Features
+
+* Play against the computer
+* Random computer moves using Python's `random` module
+* Checks for valid user input
+* Correctly determines the winner
+* Play as many rounds as you want without restarting the program
+
+## 🛠️ Built With
+
+* Python 3
+* Python `random` module
+
+## 📂 Project Structure
+
+```text
+rock-paper-scissors/
+│
+├── rock_paper_scissors.py
+└── README.md
+```
+
+## ▶️ Running the Project
+
+Clone the repository:
+
+```bash
+git clone <https://github.com/Fahimdev07/simple_python-_projects.git>
+```
+
+Go to the project folder and run:
+
+```bash
+python rock_paper_scissors.py
+```
+
+## 🎮 How to Play
+
+1. Enter one of these choices:
+
+   * `rock`
+   * `paper`
+   * `scissors`
+2. The computer will randomly make its choice.
+3. The game will display whether you **won**, **lost**, or **drew**.
+4. Choose **YES** if you want to play another round or **NO** to quit.
+
+## 📚 What I Learned
+
+While building this project, I got hands-on practice with:
+
+* Taking user input
+* Using `if`, `elif`, and `else`
+* Writing `while` loops
+* Input validation
+* Working with tuples
+* Using `random.choice()`
+* Building simple game logic
+
+This project helped me understand how to combine these concepts to create a complete program instead of solving small coding exercises.
+
+## 🔮 Future Improvements
+
+I plan to improve this project by adding:
+
+* A score counter
+* Best-of-3 and Best-of-5 game modes
+* Better input handling
+* A graphical interface using Tkinter or Pygame
+* Two-player mode
+
+## 👨‍💻 About Me
+
+I'm **Fahim Khan**, a second-year **B.E. Computer Science Engineering (AI & ML)** student.
+
+I'm currently working through a **100 Days of Python Coding Challenge** to strengthen my programming skills and build projects that prepare me for internships and a career in AI.
