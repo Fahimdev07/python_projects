@@ -1,4 +1,4 @@
-"""UPDATE THE GAME LATTER"""
+
 import random
 
 print("Welcome To Word Guessing Game")
