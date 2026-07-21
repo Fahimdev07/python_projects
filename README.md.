@@ -1,80 +1,137 @@
-# 🎮 Rock Paper Scissors
+# 🐍 Python Projects
 
-This is one of the first Python projects I built while learning programming. It's a simple command-line game where you play **Rock, Paper, Scissors** against the computer. The computer randomly chooses its move, and the game tells you whether you won, lost, or drew.
+Welcome to my Python Projects repository!
 
-## 🚀 Features
+This repository contains the projects I'm building while learning Python and improving my programming skills. Every project is part of my **100 Days of Python Coding Challenge**, where I'm focusing on writing clean code, understanding programming concepts, and building practical applications.
 
-* Play against the computer
-* Random computer moves using Python's `random` module
-* Checks for valid user input
-* Correctly determines the winner
-* Play as many rounds as you want without restarting the program
+---
 
-## 🛠️ Built With
+## 📂 Projects
 
-* Python 3
-* Python `random` module
+### 🎮 Rock Paper Scissors
 
-## 📂 Project Structure
+A simple command-line game where you play **Rock, Paper, Scissors** against the computer.
 
-```text
-rock-paper-scissors/
-│
-├── rock_paper_scissors.py
-└── README.md
-```
+#### Features
 
-## ▶️ Running the Project
+- Play against the computer
+- Random computer moves using Python's `random` module
+- Input validation
+- Win, lose, and draw detection
+- Play multiple rounds without restarting the program
 
-Clone the repository:
-
-```bash
-git clone <https://github.com/Fahimdev07/simple_python-_projects.git>
-```
-
-Go to the project folder and run:
+**Run the project**
 
 ```bash
 python rock_paper_scissors.py
 ```
 
-## 🎮 How to Play
+---
 
-1. Enter one of these choices:
+### 🎯 Word Guessing Game
 
-   * `rock`
-   * `paper`
-   * `scissors`
-2. The computer will randomly make its choice.
-3. The game will display whether you **won**, **lost**, or **drew**.
-4. Choose **YES** if you want to play another round or **NO** to quit.
+A command-line word guessing game where the player guesses one letter at a time to reveal a hidden word before running out of chances.
 
-## 📚 What I Learned
+#### Features
 
-While building this project, I got hands-on practice with:
+- Random word selection
+- Hidden word display using `*`
+- Letter-by-letter guessing
+- Duplicate guess detection
+- Input validation
+- Limited number of attempts
+- Win/Lose messages
 
-* Taking user input
-* Using `if`, `elif`, and `else`
-* Writing `while` loops
-* Input validation
-* Working with tuples
-* Using `random.choice()`
-* Building simple game logic
+**Run the project**
 
-This project helped me understand how to combine these concepts to create a complete program instead of solving small coding exercises.
+```bash
+python Word_guessing_game.py
+```
 
-## 🔮 Future Improvements
+---
 
-I plan to improve this project by adding:
+## 🛠️ Technologies Used
 
-* A score counter
-* Best-of-3 and Best-of-5 game modes
-* Better input handling
-* A graphical interface using Tkinter or Pygame
-* Two-player mode
+- Python 3
+- Python `random` module
+
+---
+
+## 📚 Concepts Practiced
+
+While building these projects, I practiced:
+
+- Variables
+- User Input
+- Strings
+- Lists
+- Tuples
+- Conditional Statements (`if`, `elif`, `else`)
+- `for` and `while` loops
+- Input Validation
+- Nested Loops
+- Random Module
+- Basic Game Logic
+
+---
+
+## ▶️ Getting Started
+
+Clone this repository:
+
+```bash
+git clone https://github.com/Fahimdev07/python-projects.git
+```
+
+Move into the project folder:
+
+```bash
+cd python-projects
+```
+
+Run any project you want:
+
+```bash
+python rock_paper_scissors.py
+```
+
+or
+
+```bash
+python Word_guessing_game.py
+```
+
+---
+
+## 🔮 Upcoming Projects
+
+I'm continuously adding new projects to this repository.
+
+Some of the upcoming projects include:
+
+- Calculator
+- Password Generator
+- Expense Tracker
+- Number Guessing Game
+- Tic Tac Toe
+- Quiz Application
+- File Organizer
+- Snake Game
+- Weather App
+- Student Management System
+
+---
+
+## 📈 Repository Goal
+
+The goal of this repository is to document my Python learning journey by building small projects that strengthen my programming fundamentals before moving on to advanced topics like Data Structures, Machine Learning, and Artificial Intelligence.
+
+---
 
 ## 👨‍💻 About Me
 
 I'm **Fahim Khan**, a second-year **B.E. Computer Science Engineering (AI & ML)** student.
 
-I'm currently working through a **100 Days of Python Coding Challenge** to strengthen my programming skills and build projects that prepare me for internships and a career in AI.
+I'm currently completing a **100 Days of Python Coding Challenge** to improve my programming skills, build real-world projects, and prepare for software engineering and AI internships.
+
+If you're learning Python too, feel free to explore these projects and follow my progress. 🚀
